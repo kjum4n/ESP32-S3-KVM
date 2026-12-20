@@ -1,0 +1,11 @@
+Firmware/main/password.h
+Firmware/build/
+Firmware/managed_components/
+Firmware/sdkconfig
+Firmware/sdkconfig.old
+*.log
+*.bin
+*.dll
+*.exe
+*.iso
+WiFi.txt
