@@ -2,6 +2,14 @@
 
 Консоль Windows для управления сервером через USB HID, HDMI-захват и Wi-Fi. Экспериментальный виртуальный DVD-ROM читает ISO с ноутбука. Аппаратные испытания пока не проводились.
 
+## Скачать v0.1.0
+
+- [Приложение для Windows x64 со всеми DLL (ZIP)](https://github.com/kjum4n/ESP32-S3-KVM/releases/download/v0.1.0/S3-KVM-Windows-x64.zip)
+- [Прошивка ESP32-S3 с виртуальным DVD-ROM (BIN)](https://github.com/kjum4n/ESP32-S3-KVM/releases/download/v0.1.0/S3-KVM-16MB.bin)
+- [Прошивка ESP32-S3 без DVD-ROM, только клавиатура и мышь (BIN)](https://github.com/kjum4n/ESP32-S3-KVM/releases/download/v0.1.0/HID-only.bin)
+
+Распакуйте ZIP и запустите `S3-KVM.exe`. Для платы N16R8 выберите одну из двух прошивок и запишите её по адресу `0x0`.
+
 ## Сборка и прошивка
 
 1. В Windows x64 запустите из корня проекта PowerShell-скрипт `./Setup.ps1`. Он загружает AForge 2.2.5 из NuGet и собирает S3-KVM.exe.
